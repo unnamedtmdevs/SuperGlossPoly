@@ -1,0 +1,61 @@
+/* 
+  Localizable.strings
+  PolyGloss
+*/
+
+// Welcome & Onboarding
+"welcome.title" = "Welcome to PolyGloss";
+"welcome.subtitle" = "Learn languages in a playful and friendly way";
+"onboarding.continue" = "Continue";
+"onboarding.back" = "Back";
+"onboarding.getStarted" = "Get Started";
+
+// Languages
+"languages.title" = "Languages";
+"languages.yourLanguages" = "Your Languages";
+"languages.addNew" = "Add New Language";
+"languages.discover" = "Discover More Languages";
+
+// Dashboard
+"dashboard.goodMorning" = "Good Morning!";
+"dashboard.goodAfternoon" = "Good Afternoon!";
+"dashboard.goodEvening" = "Good Evening!";
+"dashboard.streak" = "%d day streak!";
+"dashboard.startLearning" = "Let's start learning today!";
+"dashboard.dailyChallenge" = "Daily Challenge";
+"dashboard.yourProgress" = "Your Progress";
+"dashboard.continuelearning" = "Continue Learning";
+
+// Lessons
+"lessons.completed" = "Completed";
+"lessons.level" = "Level %d";
+"lessons.startLesson" = "Start Lesson";
+
+// Session
+"session.question" = "Question %d of %d";
+"session.submit" = "Submit Answer";
+"session.next" = "Next Question";
+"session.complete" = "Complete";
+"session.correct" = "Correct!";
+"session.incorrect" = "Not quite!";
+
+// Achievements
+"achievements.title" = "Achievements";
+"achievements.unlocked" = "Achievement Unlocked!";
+"achievements.progress" = "%d/%d";
+
+// Settings
+"settings.title" = "Settings";
+"settings.stats" = "Learning Stats";
+"settings.totalPoints" = "Total Points";
+"settings.currentStreak" = "Current Streak";
+"settings.lessonsCompleted" = "Lessons Completed";
+"settings.reset" = "Reset Progress";
+"settings.resetConfirm" = "Are you sure you want to reset all your progress?";
+"settings.version" = "Version";
+
+// Common
+"common.cancel" = "Cancel";
+"common.done" = "Done";
+"common.save" = "Save";
+

@@ -1,6 +1,6 @@
 //
 //  SuperGloss_PolyApp.swift
-//  SuperGloss Poly
+//  PolyGloss
 //
 //  Created by Simon Bakhanets on 31.12.2025.
 //
@@ -11,7 +11,7 @@ import SwiftUI
 struct SuperGloss_PolyApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            StartupCheckView()
         }
     }
 }
